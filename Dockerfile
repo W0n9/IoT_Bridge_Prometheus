@@ -1,9 +1,9 @@
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 LABEL TsungWing.Wong="TsungWing_Wong@outlook.com"
 
 # Install uv.
-COPY --from=ghcr.io/astral-sh/uv:0.6.16 /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /uvx /bin/
 
 # Copy the application into the container.
 COPY . /app
